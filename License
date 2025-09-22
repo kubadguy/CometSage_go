@@ -1,0 +1,63 @@
+CometSage Public License v1.0 (Draft)
+
+Copyright (c) 2025 Kushaal
+
+1. Definitions
+
+“Software” means the source code, object code, documentation, and any associated files provided under this license.
+
+“You” means any individual or organization exercising rights under this license.
+
+“Modified Version” means any work derived from or based on the Software, including changes, additions, or deletions.
+
+“Deploy” means to use the Software or a Modified Version internally or as part of a service, whether private or public, without distributing the source or object code.
+
+2. Permissions
+
+Subject to the conditions below, you are granted a worldwide, royalty-free, non-exclusive, non-transferable right to:
+
+Use the Software for any lawful purpose, personal or organizational.
+
+Modify the Software and create Modified Versions.
+
+Deploy the Software or any Modified Version for your own use, including on servers or as part of services.
+
+3. Distribution of Modified Versions
+
+You may distribute Modified Versions of the Software only if all of the following conditions are met:
+
+Open Source Requirement: The complete corresponding source code of the Modified Version must be made publicly available under this same license.
+
+Attribution Requirement: You must clearly credit the original author(s) and the project name “CometSage” in any distributed copies or documentation.
+
+Name Usage: The name “CometSage” may be used in distributed Modified Versions, provided attribution to the original project is clear. Misrepresentation of origin is prohibited.
+
+No Sale: Neither the Software nor any Modified Version may be sold, sublicensed, or offered as a paid standalone product. However, they may be used as part of free services.
+
+4. Distribution of the Original Version
+
+You may distribute unmodified copies of the Software, provided that:
+
+This license text is included with all copies.
+
+Proper credit is given to the original author(s).
+
+The Software is not sold as a standalone product.
+
+5. Warranty Disclaimer
+
+This Software is provided “as is”, without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and non-infringement.
+
+In no event shall the author(s) or copyright holder(s) be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the Software or the use or other dealings in the Software.
+
+6. Termination
+
+Any violation of this license immediately terminates your rights under it. Upon termination, you must cease all distribution and deployment of the Software or Modified Versions.
+
+7. Miscellaneous
+
+This license is governed by the laws of the author’s jurisdiction.
+
+If any provision of this license is held unenforceable, the remaining provisions remain in effect.
+
+Future versions of the CometSage Public License may be published. You may choose to apply the terms of a later version to your use and distribution of the Software.
